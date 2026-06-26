@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>View Rooms</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+    <style>
+
+        .table-box{
+            width:80%;
+            margin:60px auto;
+            background:white;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.3);
+            color:black;
+            text-align:center;
+        }
+
+        h2{
+            color:#1e3a8a;
+            margin-bottom:20px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        th, td{
+            padding:14px;
+            border:1px solid #ddd;
+            text-align:center;
+        }
+
+        th{
+            background:#1e3a8a;
+            color:white;
+        }
+
+        tr:hover{
+            background:#f3f4f6;
+        }
+
+        .back-btn{
+            display:inline-block;
+            margin-top:25px;
+            text-decoration:none;
+            background:#1e3a8a;
+            color:white;
+            padding:10px 20px;
+            border-radius:10px;
+        }
+
+        .back-btn:hover{
+            background:#172554;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="table-box">
+
+    <h2>Room List</h2>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Room Number</th>
+            <th>Room Type</th>
+            <th>Fees</th>
+        </tr>
+
+        <tr th:each="room : ${rooms}">
+            <td th:text="${room.id}"></td>
+            <td th:text="${room.roomNumber}"></td>
+            <td th:text="${room.roomType}"></td>
+            <td th:text="${room.fees}"></td>
+        </tr>
+    </table>
+
+    <a href="/admin-dashboard" class="back-btn">Back</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Complaint Form</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(135deg, #4b6cb7, #182848);
+        }
+
+        .container{
+            width:500px;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h2{
+            text-align:center;
+            color:#1e3c72;
+            margin-bottom:30px;
+        }
+
+        label{
+            display:block;
+            font-weight:bold;
+            margin-top:15px;
+            margin-bottom:6px;
+            color:#333;
+        }
+
+        input{
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:15px;
+        }
+
+        textarea{
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            resize:none;
+            height:100px;
+            font-size:15px;
+        }
+
+        input:focus, textarea:focus{
+            outline:none;
+            border:1px solid #1e3c72;
+        }
+
+        button{
+            width:100%;
+            margin-top:25px;
+            padding:14px;
+            background:#1e3c72;
+            color:white;
+            border:none;
+            border-radius:10px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#16325c;
+        }
+
+        .back{
+            text-align:center;
+            margin-top:18px;
+        }
+
+        .back a{
+            text-decoration:none;
+            color:gray;
+            font-size:14px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Register Complaint</h2>
+
+    <form action="/save-complaint" method="post">
+
+        <label>Student Name</label>
+        <input type="text" name="studentName" required>
+
+        <label>Complaint Type</label>
+        <input type="text" name="complaintType" required>
+
+        <label>Description</label>
+        <textarea name="description" required></textarea>
+
+        <button type="submit">Submit Complaint</button>
+
+    </form>
+
+    <div class="back">
+        <a href="/student-dashboard">← Back</a>
+    </div>
+
+</div>
+
+</body>
+</html>

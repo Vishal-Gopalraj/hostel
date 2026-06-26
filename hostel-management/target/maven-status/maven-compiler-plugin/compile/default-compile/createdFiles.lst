@@ -1,0 +1,15 @@
+com\hostel\hostel_management\ReportController.class
+com\hostel\hostel_management\StudentController.class
+com\hostel\hostel_management\Visitor.class
+com\hostel\hostel_management\RoomController.class
+com\hostel\hostel_management\ComplaintController.class
+com\hostel\hostel_management\HostelManagementApplication.class
+com\hostel\hostel_management\ComplaintRepository.class
+com\hostel\hostel_management\AdminController.class
+com\hostel\hostel_management\Student.class
+com\hostel\hostel_management\Complaint.class
+com\hostel\hostel_management\StudentRepository.class
+com\hostel\hostel_management\RoomRepository.class
+com\hostel\hostel_management\VisitorController.class
+com\hostel\hostel_management\Room.class
+com\hostel\hostel_management\VisitorRepository.class

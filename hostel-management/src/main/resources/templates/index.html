@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Hostel Management System</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        }
+
+        .container{
+            width:500px;
+            background: rgba(255,255,255,0.95);
+            padding:40px;
+            border-radius:20px;
+            text-align:center;
+            box-shadow:0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h1{
+            color:#1e3c72;
+            margin-bottom:10px;
+        }
+
+        .subtitle{
+            color:gray;
+            margin-bottom:30px;
+            font-size:14px;
+        }
+
+        a{
+            display:block;
+            width:280px;
+            margin:15px auto;
+            padding:14px;
+            text-decoration:none;
+            background:#1e3c72;
+            color:white;
+            border-radius:10px;
+            font-size:16px;
+            transition:0.3s;
+        }
+
+        a:hover{
+            background:#16325c;
+            transform:scale(1.03);
+        }
+
+        .footer{
+            margin-top:25px;
+            color:#666;
+            font-size:13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hostel Management System</h1>
+    <p class="subtitle">Manage Students, Rooms and Hostel Services</p>
+
+    <a href="/register">Student Registration</a>
+
+    <a href="/student-login">Student Login</a>
+
+    <a href="/admin-login">Admin Login</a>
+
+    <div class="footer">
+        Welcome to Hostel Management Portal
+    </div>
+
+</div>
+
+</body>
+</html>

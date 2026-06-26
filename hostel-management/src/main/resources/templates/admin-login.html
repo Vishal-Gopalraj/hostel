@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Admin Login</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(135deg, #141e30, #243b55);
+        }
+
+        .box{
+            width:420px;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            text-align:center;
+            box-shadow:0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h2{
+            margin-bottom:25px;
+            color:#1e3c72;
+        }
+
+        .icon{
+            font-size:50px;
+            margin-bottom:15px;
+        }
+
+        input{
+            width:100%;
+            padding:14px;
+            margin:12px 0;
+            border:1px solid #ccc;
+            border-radius:10px;
+            outline:none;
+            font-size:15px;
+        }
+
+        input:focus{
+            border:1px solid #1e3c72;
+        }
+
+        button{
+            width:100%;
+            padding:14px;
+            margin-top:15px;
+            background:#1e3c72;
+            color:white;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:16px;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#16325c;
+        }
+
+        .back{
+            margin-top:18px;
+        }
+
+        .back a{
+            text-decoration:none;
+            color:gray;
+            font-size:14px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <div class="icon">🔐</div>
+
+    <h2>Admin Login</h2>
+
+    <form action="/admin-login" method="post">
+
+        <input type="text"
+               name="username"
+               placeholder="Enter Admin Username"
+               required>
+
+        <input type="password"
+               name="password"
+               placeholder="Enter Password"
+               required>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <div class="back">
+        <a href="/">← Back to Home</a>
+    </div>
+
+</div>
+
+</body>
+</html>

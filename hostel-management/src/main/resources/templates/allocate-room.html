@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Allocate Room</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(135deg, #1d4350, #a43931);
+        }
+
+        .container{
+            width:500px;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h2{
+            text-align:center;
+            color:#1e3c72;
+            margin-bottom:30px;
+        }
+
+        .student-box{
+            background:#f5f5f5;
+            padding:15px;
+            border-radius:10px;
+            margin-bottom:20px;
+            text-align:center;
+            font-size:18px;
+        }
+
+        label{
+            font-weight:bold;
+            display:block;
+            margin-bottom:10px;
+            color:#333;
+        }
+
+        select{
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            margin-bottom:20px;
+            font-size:15px;
+        }
+
+        button{
+            width:100%;
+            padding:14px;
+            border:none;
+            background:#1e3c72;
+            color:white;
+            font-size:16px;
+            border-radius:10px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#16325c;
+        }
+
+        .back{
+            text-align:center;
+            margin-top:15px;
+        }
+
+        .back a{
+            text-decoration:none;
+            color:gray;
+            font-size:14px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Allocate Room</h2>
+
+    <form action="/allocate-room" method="post">
+
+        <!-- hidden student id -->
+        <input type="hidden" name="id" th:value="${student.id}">
+
+        <div class="student-box">
+            👨‍🎓 Student: 
+            <strong th:text="${student.name}"></strong>
+        </div>
+
+        <label>Select Available Room</label>
+
+        <select name="room.id">
+
+            <option th:each="room : ${rooms}"
+                    th:value="${room.id}"
+                    th:text="${room.roomNumber}">
+            </option>
+
+        </select>
+
+        <button type="submit">Allocate Room</button>
+
+    </form>
+
+    <div class="back">
+        <a href="/admin-dashboard">← Back to Dashboard</a>
+    </div>
+
+</div>
+
+</body>
+</html>

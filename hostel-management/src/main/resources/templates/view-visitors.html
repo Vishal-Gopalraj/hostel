@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>View Visitors</title>
+
+    <style>
+
+        body{
+            margin:0;
+            padding:0;
+            font-family:Arial,sans-serif;
+            background: linear-gradient(135deg,#0f172a,#334155);
+            min-height:100vh;
+        }
+
+        .container{
+            width:85%;
+            margin:50px auto;
+            background:white;
+            padding:30px;
+            border-radius:20px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        h2{
+            text-align:center;
+            color:#1e3a8a;
+            margin-bottom:25px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+        }
+
+        th, td{
+            padding:14px;
+            border:1px solid #ddd;
+            text-align:center;
+        }
+
+        th{
+            background:#1e3a8a;
+            color:white;
+        }
+
+        tr:hover{
+            background:#f3f4f6;
+        }
+
+        .back{
+            display:block;
+            width:120px;
+            margin:20px auto;
+            text-align:center;
+            text-decoration:none;
+            background:#1e3a8a;
+            color:white;
+            padding:10px;
+            border-radius:10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Visitor Records</h2>
+
+    <table>
+
+        <tr>
+            <th>ID</th>
+            <th>Visitor Name</th>
+            <th>Student Name</th>
+            <th>Purpose</th>
+            <th>Visit Date</th>
+        </tr>
+
+        <tr th:each="visitor : ${visitors}">
+            <td th:text="${visitor.id}"></td>
+            <td th:text="${visitor.visitorName}"></td>
+            <td th:text="${visitor.studentName}"></td>
+            <td th:text="${visitor.purpose}"></td>
+            <td th:text="${visitor.visitDate}"></td>
+        </tr>
+
+    </table>
+
+    <a href="/admin-dashboard" class="back">Back</a>
+
+</div>
+
+</body>
+</html>

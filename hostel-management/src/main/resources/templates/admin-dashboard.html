@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <h2>Admin Dashboard</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Students</h3>
+            <a href="/view-students" class="btn">Open</a>
+        </div>
+
+        <div class="card">
+            <h3>Add Room</h3>
+            <a href="/add-room" class="btn">Open</a>
+        </div>
+
+        <div class="card">
+            <h3>View Rooms</h3>
+            <a href="/view-rooms" class="btn">Open</a>
+        </div>
+
+        <div class="card">
+            <h3>Visitor Entry</h3>
+            <a href="/visitor-entry" class="btn">Open</a>
+        </div>
+
+        <div class="card">
+            <h3>View Visitors</h3>
+            <a href="/view-visitors" class="btn">Open</a>
+        </div>
+
+        <div class="card">
+            <h3>Complaints</h3>
+            <a href="/view-complaints" class="btn">Open</a>
+        </div>
+
+        <div class="card">
+            <h3>Reports</h3>
+            <a href="/reports-dashboard" class="btn">Open</a>
+        </div>
+
+        <div class="card">
+            <h3>Logout</h3>
+            <a href="/" class="btn">Logout</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

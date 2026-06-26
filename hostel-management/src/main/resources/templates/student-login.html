@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Student Login</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(135deg, #11998e, #38ef7d);
+        }
+
+        .container{
+            width:420px;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.25);
+            text-align:center;
+        }
+
+        .icon{
+            font-size:50px;
+            margin-bottom:10px;
+        }
+
+        h2{
+            color:#0b6b63;
+            margin-bottom:25px;
+        }
+
+        label{
+            display:block;
+            text-align:left;
+            margin-top:12px;
+            font-weight:bold;
+            color:#333;
+        }
+
+        input{
+            width:100%;
+            padding:14px;
+            margin-top:5px;
+            border:1px solid #ccc;
+            border-radius:10px;
+            outline:none;
+            font-size:15px;
+        }
+
+        input:focus{
+            border:1px solid #0b6b63;
+        }
+
+        button{
+            width:100%;
+            padding:14px;
+            margin-top:22px;
+            background:#0b6b63;
+            color:white;
+            border:none;
+            border-radius:10px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#084d48;
+        }
+
+        .error{
+            color:red;
+            margin-bottom:10px;
+            font-size:14px;
+        }
+
+        .back{
+            margin-top:18px;
+        }
+
+        .back a{
+            text-decoration:none;
+            color:gray;
+            font-size:14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="icon">🎓</div>
+
+    <h2>Student Login</h2>
+
+    <p th:if="${error}" th:text="${error}" class="error"></p>
+
+    <form action="/student-login" method="post">
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Password</label>
+        <input type="password" name="password" required>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <div class="back">
+        <a href="/">← Back to Home</a>
+    </div>
+
+</div>
+
+</body>
+</html>

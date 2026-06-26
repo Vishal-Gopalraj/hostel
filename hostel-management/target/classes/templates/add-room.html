@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Add Room</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(135deg, #4b6cb7, #182848);
+        }
+
+        .container{
+            width:450px;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h2{
+            text-align:center;
+            color:#1e3c72;
+            margin-bottom:30px;
+        }
+
+        label{
+            display:block;
+            margin-top:15px;
+            margin-bottom:5px;
+            font-weight:bold;
+            color:#333;
+        }
+
+        input{
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:15px;
+        }
+
+        input:focus{
+            outline:none;
+            border:1px solid #1e3c72;
+        }
+
+        button{
+            width:100%;
+            margin-top:25px;
+            padding:14px;
+            background:#1e3c72;
+            color:white;
+            border:none;
+            border-radius:10px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#16325c;
+        }
+
+        .back{
+            text-align:center;
+            margin-top:20px;
+        }
+
+        .back a{
+            text-decoration:none;
+            color:gray;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Add Hostel Room</h2>
+
+    <form action="/save-room" method="post">
+
+        <label>Room Number</label>
+        <input type="text" name="roomNumber" required>
+
+        <label>Room Type</label>
+        <input type="text" name="roomType" placeholder="Single / Double / Triple" required>
+
+        <label>Fees</label>
+        <input type="number" name="fees" required>
+
+        <button type="submit">Save Room</button>
+
+    </form>
+
+    <div class="back">
+        <a href="/admin-dashboard">← Back</a>
+    </div>
+
+</div>
+
+</body>
+</html>

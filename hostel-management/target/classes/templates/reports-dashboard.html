@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Reports Dashboard</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(135deg, #141e30, #243b55);
+        }
+
+        .container{
+            width:850px;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 10px 30px rgba(0,0,0,0.3);
+            text-align:center;
+        }
+
+        h2{
+            color:#1e3c72;
+            margin-bottom:35px;
+            font-size:32px;
+        }
+
+        .card-box{
+            display:flex;
+            justify-content:center;
+            gap:25px;
+            flex-wrap:wrap;
+            margin-bottom:35px;
+        }
+
+        .card{
+            width:180px;
+            padding:25px;
+            border-radius:15px;
+            background:#f8f9fa;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-6px);
+        }
+
+        .icon{
+            font-size:38px;
+            margin-bottom:10px;
+        }
+
+        .card h3{
+            color:#2c3e50;
+            margin-bottom:8px;
+            font-size:18px;
+        }
+
+        .count{
+            font-size:28px;
+            font-weight:bold;
+            color:#1e3c72;
+        }
+
+        .btn{
+            text-decoration:none;
+            background:#1e3c72;
+            color:white;
+            padding:12px 25px;
+            border-radius:10px;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#16325c;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Hostel Reports Dashboard</h2>
+
+    <div class="card-box">
+
+        <div class="card">
+            <div class="icon">👨‍🎓</div>
+            <h3>Students</h3>
+            <div class="count" th:text="${students}"></div>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏠</div>
+            <h3>Rooms</h3>
+            <div class="count" th:text="${rooms}"></div>
+        </div>
+
+        <div class="card">
+            <div class="icon">👥</div>
+            <h3>Visitors</h3>
+            <div class="count" th:text="${visitors}"></div>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚠️</div>
+            <h3>Complaints</h3>
+            <div class="count" th:text="${complaints}"></div>
+        </div>
+
+    </div>
+
+    <a href="/admin-dashboard" class="btn">Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>
